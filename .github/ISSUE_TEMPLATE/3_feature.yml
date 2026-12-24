@@ -1,0 +1,24 @@
+name: 新規機能
+description: アプリに新しい機能を追加する
+title: "[Feature] "
+labels: ["feature"]
+body:
+  - type: textarea
+    attributes:
+      label: 概要
+      description: どんな機能を追加するか書いてください。
+      placeholder: "例: 期限切れのTodoの件数を一覧の上に表示する"
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: 必要な理由
+      description: この機能で何が良くなるか。
+    validations:
+      required: true
+  - type: checkboxes
+    attributes:
+      label: 確認
+      options:
+        - label: 同じ内容のIssueがすでにないか確認した
+          required: true

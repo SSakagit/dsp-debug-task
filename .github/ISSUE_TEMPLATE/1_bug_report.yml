@@ -1,0 +1,24 @@
+name: バグ報告
+description: アプリの動きがおかしい・エラーになる・セキュリティ上の問題がある・処理や書き方に無駄がある
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    attributes:
+      label: 概要
+      description: どんな操作をすると、どんな問題が起きるか書いてください。
+      placeholder: "例: 検索欄に存在しないキーワードを入れて検索すると、エラー画面になる"
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: 修正方針
+      description: どう直そうと考えているか。予想で大丈夫です（実装するときに正しければOK）。
+    validations:
+      required: true
+  - type: checkboxes
+    attributes:
+      label: 確認
+      options:
+        - label: 同じ内容のIssueがすでにないか確認した
+          required: true

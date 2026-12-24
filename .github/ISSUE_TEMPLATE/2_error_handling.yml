@@ -1,0 +1,24 @@
+name: エラーハンドリングの追加
+description: 想定外の入力や失敗に対する処理が足りない箇所を直す
+title: "[Error Handling] "
+labels: ["error-handling"]
+body:
+  - type: textarea
+    attributes:
+      label: 概要
+      description: どこで、どんな処理が足りないか書いてください。
+      placeholder: "例: Todo追加時に、タイトルが空でも登録できてしまう"
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: 修正方針
+      description: どう扱うようにするか。予想で大丈夫です（実装するときに正しければOK）。
+    validations:
+      required: true
+  - type: checkboxes
+    attributes:
+      label: 確認
+      options:
+        - label: 同じ内容のIssueがすでにないか確認した
+          required: true
